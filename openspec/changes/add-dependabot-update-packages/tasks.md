@@ -14,7 +14,7 @@
   
   Verificación: borra `out/`, ejecuta `npm ci` (sin avisos EBADENGINE con la versión de Node elegida), `npm test` en verde y `npx vsce package`. La lista de `npx vsce ls` debe ser igual a la del paso 1. Borra el .vsix generado. Indica en el resumen final la versión anterior y la nueva de cada paquete directo.
 
-- [ ] 1.2 Añadir la configuración de Dependabot
+- [x] 1.2 Añadir la configuración de Dependabot
   Crea .github/dependabot.yml con este contenido (los comentarios del repositorio van en inglés):
   
   ```yaml
