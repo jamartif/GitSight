@@ -44,3 +44,5 @@
   No añadas fusión automática, etiquetas, revisores ni workflows nuevos. No hace falta añadir tests: el proyecto no tiene un lector de YAML como dependencia directa y no debe instalarse uno.
   
   Verificación: el YAML es válido (sangría con espacios, `version: 2`, dos entradas en `updates`), `npm test` sigue en verde y `npx vsce ls` no incluye el archivo, porque .vscodeignore ya excluye `.github/**`.
+
+- [x] 1.3 Corregir la revisión
