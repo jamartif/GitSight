@@ -1,6 +1,6 @@
 ## 1. Implementación
 
-- [ ] 1.1 Actualizar los paquetes npm y el Node de publicación
+- [x] 1.1 Actualizar los paquetes npm y el Node de publicación
   Requiere acceso al registro de npm y Node 22 o superior en local. No edites package-lock.json a mano: si no hay acceso al registro, detente e informa.
   
   1. Ejecuta `npm ci` y `npm test` para confirmar que se parte en verde. Guarda la salida de `npx vsce ls`.
