@@ -896,7 +896,7 @@
   "devDependencies": {
     "@types/node": "^20.19.43",
     "@types/vscode": "~1.90.0",
-    "@vscode/vsce": "^3.9.2",
+    "@vscode/vsce": "^4.1.1",
     "typescript": "^6.0.0"
   }
 }
