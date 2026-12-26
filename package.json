@@ -2,7 +2,7 @@
   "name": "gitsight-free",
   "displayName": "GitSight — Free Git Supercharged",
   "description": "100% free and open-source Git superpowers for VS Code: inline blame, hovers, CodeLens, heatmaps, file & line history, commit graph, branches, tags, stashes, worktrees, contributors, commit search, remote links and more. No accounts, no paywalls, no telemetry.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "jamartif",
   "license": "MIT",
   "icon": "resources/icon.png",
@@ -896,7 +896,10 @@
   "devDependencies": {
     "@types/node": "^20.19.43",
     "@types/vscode": "~1.90.0",
-    "@vscode/vsce": "^3.9.2",
+    "@vscode/vsce": "^4.1.1",
     "typescript": "^6.0.0"
+  },
+  "overrides": {
+    "minimatch": "^11.0.27"
   }
 }

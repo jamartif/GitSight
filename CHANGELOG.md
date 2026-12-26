@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.1
+
+No functional changes.
+
+### Maintenance
+- Updated the packaging tools (`@vscode/vsce` 4, `minimatch` 11) to resolve every `npm audit` advisory. They are development dependencies and were never part of the extension.
+
 ## 1.0.0
 
 First stable release. No functional changes since 0.3.0: commands, settings, views and the minimum VS Code version (1.90) stay the same.
