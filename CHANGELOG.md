@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.0
+
+First stable release. No functional changes since 0.3.0: commands, settings, views and the minimum VS Code version (1.90) stay the same.
+
+### Maintenance
+- Built with TypeScript 6, and releases are packaged with Node.js 22.
+- Dependabot checks the npm packages and GitHub Actions every week.
+
 ## 0.3.0
 
 ### Security

@@ -1,0 +1,21 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    ignore:
+      # Must match the minimum supported VS Code (engines.vscode).
+      - dependency-name: '@types/vscode'
+        update-types:
+          - version-update:semver-major
+          - version-update:semver-minor
+      # Must match the Node.js major bundled with that VS Code.
+      - dependency-name: '@types/node'
+        update-types:
+          - version-update:semver-major
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
